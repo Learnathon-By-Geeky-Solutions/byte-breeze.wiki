@@ -1,4 +1,4 @@
-.<h1 align = "center"> Smart Parcel Delivery System</h1>
+
 <h3 align="center">Let's design Smart Parcel Delivery System</h3>
 
 ## Table of Contents
