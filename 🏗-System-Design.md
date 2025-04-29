@@ -3,6 +3,7 @@
 
 ## Table of Contents
 - [System Requirements](#system-requirements)
+- [System Architecture](#system-architecture)
 - [Use Case Diagram](#use-case-diagram)
 - [Class Diagram](#class-diagram)
 - [Activity Diagrams](#activity-diagrams)
@@ -73,6 +74,13 @@ We will focus on the following set of requirements while designing the Smart Par
 - Monitor system analytics and performance.
 - Handle pricing control, fraud detection, and mitigation.
 - Generate reports for cost analysis and business insights.
+
+
+## System Architecture
+
+
+
+
 
 ## Use Case Diagram
 The main actors in our system are:
