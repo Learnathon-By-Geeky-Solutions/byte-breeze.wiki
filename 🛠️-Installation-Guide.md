@@ -3,11 +3,11 @@
 # 📦 Prerequisites
 Make sure you have the following installed:
 
-Docker & Docker Compose
+- Docker & Docker Compose
 
-Java 17+
+- Java 17+
 
-Gradle (or use ./gradlew if wrapper included)
+- Gradle (or use ./gradlew if wrapper included)
 
 # 🧪 Step 1: Clone the Repository
 ```bash
