@@ -28,7 +28,7 @@ satisfaction.
 
 
 <p align="center">
-    <img src="images/smart parcel deliverysystem.webp" width = 40%  alt="smart parcel delivery cl">
+    <img src="https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/blob/main/docs/Team/UML/images/Parcel_Delivery_Rider_logo.png" width = 40%  alt="smart parcel delivery cl">
     <br />
     Smart parcel delivery system
 </p>
@@ -105,7 +105,7 @@ Here are the top use cases of the smart parcel delivery system:
 Here is the use case diagram of our smart parcel delivery system:
 
 <p align="center">
-    <img src="uml_use_case_diagram_Bytr_breeze.jpg" alt="smart parcel delivery Use case">
+    <img src="https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/blob/main/docs/Team/UML/uml_use_case_diagram_Bytr_breeze.jpg" alt="smart parcel delivery Use case">
     <br />
     Use Case Diagram for Smart parcel delivery system
 </p>
@@ -126,13 +126,13 @@ Here is the use case diagram of our smart parcel delivery system:
 
 
 <p align="center">
-    <img src="uml_class_diagram_Bytr_breeze.jpg" alt="Parcel Delivery Class Diagram">
+    <img src="https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/blob/main/docs/Team/UML/uml_class_diagram_Bytr_breeze.jpg" alt="Parcel Delivery Class Diagram">
     <br />
     Class Diagram for Smart Parcel Delivery System
 </p>
 
 <p align="center">
-    <img src="images/classdiagram convention.jpg" alt="Class diagram convention">
+    <img src="https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/blob/main/docs/Team/UML/images/classdiagram%20convention.jpg" alt="Class diagram convention">
     <br />
     Type of UML relationship sign
 </p>
@@ -143,7 +143,7 @@ Here is the use case diagram of our smart parcel delivery system:
 ### Parcel Booking Process by Customer(sender):
 
 <p align="center">
-    <img src="uml_customer_activity_diagram_Bytr_breeze.jpg" alt=" Activity Diagram for Customer(sender)">
+    <img src="https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/blob/main/docs/Team/UML/uml_customer_activity_diagram_Bytr_breeze.jpg" alt=" Activity Diagram for Customer(sender)">
     <br />
     Activity Diagram for Customer(sender) of Smart Parcel Delivery System
 </p>
@@ -152,7 +152,7 @@ Here is the use case diagram of our smart parcel delivery system:
 ### Parcel Delivery Process By Rider:
 
 <p align="center">
-    <img src="uml_rider_activity_diagram.jpg" alt="Activity Diagram for Delivery Rider">
+    <img src="https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/blob/main/docs/Team/UML/uml_rider_activity_diagram.jpg" alt="Activity Diagram for Delivery Rider">
     <br />
     Activity Diagram for Delivery Rider of Smart Parcel Delivery System
 </p>
