@@ -78,6 +78,11 @@ We will focus on the following set of requirements while designing the Smart Par
 
 ## System Architecture
 
+### Architecture Diagram
+<div align="center">
+  <img src="https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/blob/main/docs/Team/UML/images/system-architecture-diagram.png" alt="delivery system flow" width="70%"><br/>
+  <p> <b>High level architecture of our system</b></p>
+</div>
 
 
 
