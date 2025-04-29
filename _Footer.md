@@ -1,1 +1,2 @@
-### **.<div align = right>Team Byte-breeze</div>**
+- 🌐 Website: [Delivery Parcel](https://deliveryparcel.me)
+- 📘 Code: [QuickDrop](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze)
