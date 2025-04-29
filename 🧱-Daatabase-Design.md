@@ -85,7 +85,7 @@ The following describes the relationships between the database tables:
 
 ## 6️⃣ **Database Diagram**
 
-![ER Diagram](ER_Diagram_V2.jpeg)
+![ER Diagram](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/blob/main/docs/Team/database/ER_Diagram_V2.jpeg)
 
 The Entity-Relationship (ER) diagram above visually represents the database schema and relationships between tables.
 
