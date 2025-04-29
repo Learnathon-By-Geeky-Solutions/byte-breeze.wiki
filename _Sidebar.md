@@ -1,4 +1,4 @@
-## Table of Contents
+# 🌐 Table of Contents
 - [🏠 Home](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki)
 - [🎯 Introduction](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%8F%A0-Introduction)
 - [🏗 System Design](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%8F%97-System-Design)
