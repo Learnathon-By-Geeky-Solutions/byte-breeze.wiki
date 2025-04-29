@@ -18,21 +18,13 @@
 
 - [📢 Contribution Guidlines](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline)
   - [📦 Repository Structure](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline#-repository-structure)
-
   - [🧑‍🏭 How to Contribute](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline#-how-to-contribute)
-
   - [🌳 Branching Strategy](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline#-branching-strategy)
-
   - [🎯 Commit Message Guidelines](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline#-commit-message-guidelines)
-
   - [🧪 Testing Standards](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline#-testing-standards)
-
   - [📐 Code Style Guidelines](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline#-code-style-guidelines)
-
   - [✅ Pull Request Checklist](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline#-pull-request-checklist)
-
   - [📞 Need Help?](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%A2-Contribution-Guidline#-need-help)
-
 
 
 - [📜 Licensing Guidelines](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/wiki/%F0%9F%93%9C-Licensing-Guidelines)
