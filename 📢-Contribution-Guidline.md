@@ -173,7 +173,7 @@ test/* | Test coverage enhancements
 <p data-start="3804" data-end="3868" class="">If you're stuck or unsure about how to contribute, feel free to:</p>
 <ul data-start="3870" data-end="3999">
 <li data-start="3870" data-end="3932" class="">
-<p data-start="3872" data-end="3932" class="">Create a <a data-start="3881" data-end="3932" rel="noopener" target="_new" class="" href="https://github.com/your-repo/issues">GitHub Issue</a></p>
+<p data-start="3872" data-end="3932" class="">Create a <a data-start="3881" data-end="3932" rel="noopener" target="_new" class="" href="https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze/issues">GitHub Issue</a></p>
 </li>
 <li data-start="3933" data-end="3960" class="">
 <p data-start="3935" data-end="3960" class="">Reach out to a maintainer</p>
