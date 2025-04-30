@@ -11,8 +11,8 @@ Make sure you have the following installed:
 
 # 🧪 Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-org/smart-delivery-system.git
-cd smart-delivery-system
+git clone git@github.com:Learnathon-By-Geeky-Solutions/byte-breeze.git
+cd byte-breeze
 ```
 
 # 🐳 Step 2: Run Docker Containers
