@@ -1,2 +1,2 @@
-- 🌐 Website: [Delivery Parcel](https://deliveryparcel.me)
-- 📘 Code: [QuickDrop](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze)
+- 🌐 Website: [🧰 Delivery Parcel](https://deliveryparcel.me)
+- 📘 Code: [📁 Delivery Parcel](https://github.com/Learnathon-By-Geeky-Solutions/byte-breeze)
