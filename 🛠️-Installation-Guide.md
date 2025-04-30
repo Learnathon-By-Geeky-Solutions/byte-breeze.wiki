@@ -13,6 +13,7 @@ Make sure you have the following installed:
 ```bash
 git clone https://github.com/your-org/smart-delivery-system.git
 cd smart-delivery-system
+```
 
 # 🐳 Step 2: Run Docker Containers
 Start PostgreSQL and Adminer using Docker Compose:
@@ -41,6 +42,9 @@ OR
 ./gradlew build
 java -jar build/libs/<jar file name>.jar
 ```
+The app will start on the default port: http://localhost:8080
+
+
 # 📄 File Overview
 ✅ docker-compose.yml
 - postgres: Sets up the main database container
