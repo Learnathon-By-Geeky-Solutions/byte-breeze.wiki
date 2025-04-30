@@ -77,17 +77,19 @@
 </ol>
 <hr data-start="1993" data-end="1996" class="">
 <h2 data-start="1998" data-end="2022" class="">🌳 Branching Strategy</h2>
-<div class="tableContainer horzScrollShadows relative">
-Branch Name | Purpose
+
+
+Branch Name | Purpose|
 -- | --
-main | Latest stable release
-dev | Active development branch
-feature/* | New features
-bugfix/* | Bug fixes
-hotfix/* | Emergency production fixes
-docs/* | Documentation changes
-test/* | Test coverage enhancements
-</div>
+main | Latest stable release|
+dev | Active development branch|
+feature/* | New features|
+bugfix/* | Bug fixes|
+hotfix/* | Emergency production fixes|
+docs/* | Documentation changes|
+test/* | Test coverage enhancements|
+
+
 <p data-start="2556" data-end="2565" class="">Examples:</p>
 <ul data-start="2566" data-end="2648">
 <li data-start="2566" data-end="2596" class="">
@@ -105,6 +107,9 @@ test/* | Test coverage enhancements
 <p data-start="2688" data-end="2766" class="">Follow <a data-start="2695" data-end="2765" rel="noopener" target="_new" class="cursor-pointer">Conventional Commits</a>:</p>
 <code class="whitespace-pre!"><span><span><span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">type</span></span></span></span><span>&gt;(scope): </span><span><span class="hljs-tag">&lt;<span class="hljs-name">short</span></span></span><span> </span><span><span class="hljs-attr">summary</span></span><span>&gt;
 </span></span></code>
+
+---
+
 <p data-start="2808" data-end="2878" class=""><strong data-start="2808" data-end="2817">Types</strong>: <code data-start="2819" data-end="2825">feat</code>, <code data-start="2827" data-end="2832">fix</code>, <code data-start="2834" data-end="2840">docs</code>, <code data-start="2842" data-end="2849">style</code>, <code data-start="2851" data-end="2861">refactor</code>, <code data-start="2863" data-end="2869">test</code>, <code data-start="2871" data-end="2878">chore</code></p>
 <p data-start="2880" data-end="2893" class=""><strong data-start="2880" data-end="2892">Examples</strong>:</p>
 <ul data-start="2894" data-end="3024">
